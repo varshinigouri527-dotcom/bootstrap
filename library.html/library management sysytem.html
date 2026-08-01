@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Library Management System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+header{
+    background:#020066;
+    color:rgba(255, 255, 255, 0.999);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+header img{
+    width:90px;
+    height:90px;
+    border-radius:8px;
+}
+
+header h1{
+    flex:1;
+    text-align:center;
+    font-size:34px;
+}
+
+nav{
+    background:#00509e;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 25px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.hero{
+    text-align:center;
+    padding:50px;
+}
+
+.hero h2{
+    color:#003366;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.books{
+    padding:30px;
+}
+
+.books h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#980942b5;
+}
+
+.book-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.book{
+    background:rgb(239, 186, 88);
+    width:200px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+    text-align:center;
+    padding:15px;
+}
+
+.book img{
+    width:150px;
+    height:200px;
+}
+
+.book h3{
+    margin-top:10px;
+}
+
+footer{
+    background:#003366;
+    color:rgba(170, 84, 84, 0.756);
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+    <!-- BV Raju Photo -->
+    <img src="c:\Users\Medha\Desktop\library management system\images.jpg" alt="BV Raju">
+
+    <!-- Title -->
+    <h1 style="color:rgb(189, 164, 21)"><u>Library Management System</u></h1>
+
+    <!-- BVRIT Logo -->
+    <img src="c:\Users\Medha\Desktop\library management system\images.png" alt="BVRIT Logo">
+
+</header>
+
+<nav><u>
+    <a href="login.com">Login</a>
+    <a href="Register.com">Register</a>
+    <a href="Cart.com">Cart</a>
+    <a href="Catalog.com">Catalog</a>
+    </u>
+</nav>
+
+<section class="hero">
+    <h2 style="color:rgb(45, 45, 237)">Welcome to BVRIT Library</h2>
+    <p>Search, borrow and manage your books online.</p>
+</section>
+
+<section class="books">
+
+<h2>Popular Textbooks</h2>
+
+<div class="book-container">
+
+<div class="book">
+<img src="c:\Users\Medha\Desktop\library management system\images (1).jpg" alt="C Programming">
+<h3>C Programming</h3>
+</div>
+
+<div class="book">
+<img src="c:\Users\Medha\Desktop\library management system\images (2).jpg" alt="Python">
+<h3>Python Programming</h3>
+</div>
+
+<div class="book">
+<img src="c:\Users\Medha\Desktop\library management system\images (3).jpg" alt="Java">
+<h3>Java Programming</h3>
+</div>
+
+<div class="book">
+<img src="c:\Users\Medha\Desktop\library management system\images (4).jpg" alt="DBMS">
+<h3>Database Management System</h3>
+</div>
+
+<div class="book">
+<img src="c:\Users\Medha\Desktop\library management system\images (5).jpg" alt="Operating Systems">
+<h3>Operating Systems</h3>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+    © 2026 BVRIT Library Management System
+</footer>
+
+</body>
+</html>
