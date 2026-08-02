@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* Navigation */
+header{
+    background:#0d47a1;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:90%;
+    margin:auto;
+    padding:15px 0;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Home */
+#home{
+    height:100vh;
+    background:linear-gradient(135deg,#42a5f5,#1565c0);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.home-content h1{
+    font-size:55px;
+}
+
+.home-content span{
+    color:yellow;
+}
+
+.home-content p{
+    margin:20px 0;
+    font-size:22px;
+}
+
+.btn{
+    display:inline-block;
+    background:white;
+    color:#1565c0;
+    text-decoration:none;
+    padding:12px 30px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:yellow;
+}
+
+/* About */
+#about{
+    padding:80px 10%;
+    background:white;
+}
+
+#about h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1565c0;
+}
+
+.about-box{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.about-box img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    border:5px solid #1565c0;
+}
+
+.about-text{
+    max-width:600px;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* Skills */
+#skills{
+    padding:80px 10%;
+    background:#eef4ff;
+}
+
+#skills h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1565c0;
+}
+
+.skill{
+    margin:20px 0;
+}
+
+.bar{
+    width:100%;
+    background:#ddd;
+    height:20px;
+    border-radius:20px;
+}
+
+.progress{
+    height:20px;
+    border-radius:20px;
+    background:#1565c0;
+}
+
+.html{width:95%;}
+.css{width:90%;}
+.c{width:85%;}
+.python{width:80%;}
+
+/* Contact */
+#contact{
+    padding:80px 10%;
+    background:white;
+}
+
+#contact h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1565c0;
+}
+
+form{
+    max-width:500px;
+    margin:auto;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#1565c0;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#0d47a1;
+}
+
+/* Footer */
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:10px;
+}
+
+.home-content h1{
+    font-size:40px;
+}
+
+.about-box{
+    flex-direction:column;
+    text-align:center;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">Portfolio</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home">
+    <div class="home-content">
+        <h1>Hello, I'm <span>Varshini</span></h1>
+        <p>Computer Science Engineering Student | Web Developer</p>
+        <a href="#about" class="btn">Learn More</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="about-box">
+        <img src="https://via.placeholder.com/220" alt="Profile">
+
+        <div class="about-text">
+            <p>
+                Hello! I am a Computer Science Engineering student.
+                I love Web Development, C Programming, Python,
+                and solving coding challenges. I enjoy learning new
+                technologies and building creative projects.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skill">
+        <p>HTML</p>
+        <div class="bar">
+            <div class="progress html"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <p>CSS</p>
+        <div class="bar">
+            <div class="progress css"></div>
+        </div>
+    </div>
+
+    <
