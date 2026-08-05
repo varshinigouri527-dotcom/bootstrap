@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Library Catalog</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+}
+
+/* Header */
+header{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    margin:0;
+}
+
+header h3{
+    margin:5px;
+}
+
+/* Navigation */
+nav{
+    background:#0055a5;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Catalog */
+.catalog{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    padding:30px;
+}
+
+.book{
+    background:white;
+    width:250px;
+    margin:15px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+    text-align:center;
+    padding:15px;
+}
+
+.book img{
+    width:150px;
+    height:200px;
+}
+
+.book h2{
+    color:#003366;
+}
+
+.book p{
+    font-size:15px;
+}
+
+button{
+    background:#007bff;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:green;
+}
+
+/* Footer */
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>BVRIT HYDERABAD College of Engineering for Women</h1>
+    <h3>Library Management System</h3>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+    <a href="catalog.html">Catalog</a>
+    <a href="cart.html">Cart</a>
+</nav>
+
+<section class="catalog">
+
+<div class="book">
+    <img src="c:\Users\Medha\Desktop\library management system\images (2).jpg" alt="Python Book">
+    <h2>Python Programming</h2>
+    <p>Author: Guido van Rossum</p>
+    <p>Category: Programming</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="book">
+    <img src="c:\Users\Medha\Desktop\library management system\images (3).jpg" alt="Java Book">
+    <h2>Java Fundamentals</h2>
+    <p>Author: James Gosling</p>
+    <p>Category: Programming</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="book">
+    <img src="c:\Users\Medha\Desktop\library management system\images (1).jpg" alt="C Programming">
+    <h2>C Programming</h2>
+    <p>Author: Dennis Ritchie</p>
+    <p>Category: Programming</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="book">
+    <img src="c:\Users\Medha\Desktop\library management system\images (4).jpg" alt="DBMS">
+    <h2>Database Management System</h2>
+    <p>Author: Korth</p>
+    <p>Category: Database</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="book">
+    <img src="c:\Users\Medha\Desktop\library management system\images (6).jpg" alt="DSA">
+    <h2>Data Structures</h2>
+    <p>Author: Mark Allen Weiss</p>
+    <p>Category: Computer Science</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="book">
+    <img src="c:\Users\Medha\Desktop\library management system\images (5).jpg" alt="Operating System">
+    <h2>Operating Systems</h2>
+    <p>Author: Galvin</p>
+    <p>Category: Computer Science</p>
+    <button>Add to Cart</button>
+</div>
+
+</section>
+
+<footer>
+    <p>© 2026 BVRIT Hyderabad College of Engineering for Women | Library Management System</p>
+</footer>
+
+</body>
+</html>
